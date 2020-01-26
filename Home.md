@@ -1,6 +1,14 @@
 <img src="https://raw.githubusercontent.com/pardeike/Harmony/master/HarmonyLogo.png" alt="Harmony" width="128" />
 
+#Harmony 1.2.01
+
 A library for patching, replacing and decorating .NET methods during runtime.
+
+---
+
+🔻 **Note: This Wiki is only for Harmony v1.2.0.1<br>
+Harmony 2 has its own [documentation site](https://harmony.pardeike.net).**
+
 ---
 
 If you develop in C# and your code is loaded as a module/plugin into a host application, you can use Harmony to alter the functionality of all the available assemblies of that application. Where other patch libraries simply allow you to replace the original method, Harmony goes one step further and gives you:
