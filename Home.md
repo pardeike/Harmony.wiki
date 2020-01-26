@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/pardeike/Harmony/master/HarmonyLogo.png" alt="Harmony" width="128" />
 
-#Harmony 1.2.01
+### Harmony 1.2.01 Wiki
 
 A library for patching, replacing and decorating .NET methods during runtime.
 
